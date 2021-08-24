@@ -24,5 +24,6 @@ Firefox | C:\Program Files\Mozilla Firefox\
 ShareX | C:\Program Files\ShareX\
 Draw.io | C:\Program Files\draw.io\
 OBS-Studio | C:\Program Files\obs-studio\
-
-
+Github Desktop | C:\Users\admin\AppData\Local\GitHubDesktop\
+7Zip | C:\ProgramData\Microsoft\Windows\Start Menu\Programs\7-Zip\
+Storyboarder | "C:\Program Files\Storyboarder\
